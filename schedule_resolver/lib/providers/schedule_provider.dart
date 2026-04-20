@@ -16,8 +16,8 @@ class ScheduleProvider extends ChangeNotifier {
   required TimeOfDay endTime,
   required int urgency,
   required int importance,
-  required double estimaterEffortHours,
-  required String enregyLevel
+  required double estimatedEffortHours,
+  required String energyLevel
 }) {
     final newTask = TaskModel(
       id: _uuid.v4(),
@@ -28,8 +28,8 @@ class ScheduleProvider extends ChangeNotifier {
       endTime: endTime,
       urgency: urgency,
       importance: importance,
-      estimatedEffortHours: estimaterEffortHours,
-      energyLevel: enregyLevel,
+      estimatedEffortHours: estimatedEffortHours,
+      energyLevel: energyLevel,
     );
     _tasks.add(newTask);
     notifyListeners();
